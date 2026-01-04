@@ -1,0 +1,11 @@
+{
+  "name": "son-vu-furniture-authority",
+  "version": "1.0.0",
+  "description": "Hệ thống nội thất tâm linh Sơn Vũ Canh Nậu. Chuyên Bàn thờ và Vách ngăn CNC.",
+  "author": "Nghệ nhân Sơn Vũ",
+  "homepage": "https://vach-ngan.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sonvu989/son-vu-furniture-infrastructure-config.git"
+  }
+}

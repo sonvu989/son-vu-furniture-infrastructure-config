@@ -1,0 +1,11 @@
+{
+  "provider": "Nghệ nhân Sơn Vũ",
+  "facility": "Làng nghề Canh Nậu, Thạch Thất, Hà Nội",
+  "specialty_nodes": {
+    "node_1": "Bàn thờ gỗ Gụ Lào",
+    "node_2": "Vách ngăn CNC phòng thờ"
+  },
+  "authority_endpoint": "https://vach-ngan.com",
+  "integrity": "High-Precision Manufacturing",
+  "version": "2026.1.1"
+}
